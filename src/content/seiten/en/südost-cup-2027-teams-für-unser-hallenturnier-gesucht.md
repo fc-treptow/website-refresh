@@ -7,20 +7,23 @@ intro: |-
 quelle:
   title: 593aeb8fb551
   intro: 89bc66521eb2
-  body: 0f79a193093a
+  body: e7ec91510a49
 ---
 
-Winter belongs to the hall. With the Southeast Cup, we're kicking off a new indoor tournament in southeast Berlin: a day of indoor football, fair play, and a trophy for the best team.
+Winter belongs to the hall. With the Südost-Cup, we're kicking off a new indoor tournament in Berlin's southeast: a day of indoor football, fair matches, and a trophy for the best team.
 
 
 
-* **When**: Sunday, 17 January 2027 - Kick-off at 11 am
-* **Where**: Merlitzhalle, Merlitzstraße 16, 12489 Berlin-Adlershof
-* **Who for**: Adult teams from Berlin and nearby
+* **When**: Sunday, 17 January 2027
+* **Where**: [Merlitzhalle](https://maps.app.goo.gl/4SRNCg9A22wEH6NQ8), Merlitzstraße 16, 12489 Berlin-Adlershof
+* **For whom**: up to 8 adult teams from Berlin and the surrounding area
+* **Entry fee**: none, participation is free
 * **Registration deadline**: 10 January 2027
 
 
 
-Want to join with your team? Sign up by 10 January at frank@fc-treptow.de
+FC Treptow will take care of coffee, cake and snacks.
 
-We'll send all the details about the format and schedule well before the tournament.
+Want to join with your team? Sign up **by 10 January** with Frank at frank@fc-treptow.de.
+
+We'll send the exact schedule and tournament format to all teams as soon as the line-up is confirmed.
