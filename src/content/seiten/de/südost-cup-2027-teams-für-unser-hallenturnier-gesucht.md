@@ -14,13 +14,16 @@ Der Winter gehört der Halle. Mit dem Südost-Cup starten wir ein neues Hallentu
 
 
 
-* **Wann**: Sonntag, 17. Januar 2027 - Anstoss 11 Uhr
-* **Wo**: Merlitzhalle, Merlitzstraße 16, 12489 Berlin-Adlershof
-* **Für wen**: Erwachsenenteams aus Berlin und Umgebung
+* **Wann**: Sonntag, 17. Januar 2027
+* **Wo**: [Merlitzhalle](https://maps.app.goo.gl/4SRNCg9A22wEH6NQ8), Merlitzstraße 16, 12489 Berlin-Adlershof
+* **Für wen**: bis zu 8 Erwachsenenteams aus Berlin und Umgebung
+* **Startgeld**: keins, die Teilnahme ist kostenlos
 * **Anmeldeschluss**: 10. Januar 2027
 
 
 
-Ihr wollt mit eurem Team dabei sein? Meldet euch bis zum 10. Januar unter frank@fc-treptow.de 
+Für Kaffee, Kuchen und Snacks sorgt der FC Treptow.
 
-Alle Details zu Modus und Ablauf schicken wir euch rechtzeitig vor dem Turnier.
+Ihr wollt mit eurem Team dabei sein? Meldet euch **bis zum 10. Januar** bei Frank unter frank@fc-treptow.de.
+
+Den genauen Spielplan und den Turniermodus schicken wir allen Teams, sobald das Teilnehmerfeld feststeht.
