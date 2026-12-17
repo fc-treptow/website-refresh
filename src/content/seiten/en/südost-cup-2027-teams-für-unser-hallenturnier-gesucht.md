@@ -4,10 +4,12 @@ intro: |-
   On 17 January 2027, FC Treptow invites you to the first Southeast Cup at the Merlitzhalle Adlershof. The tournament is open to teams from Berlin and the surrounding area.
 
   Register by 10 January.
+imageAlt: FC Treptow Southeast Cup Indoor Tournament 2027
 quelle:
   title: 593aeb8fb551
   intro: 89bc66521eb2
   body: e7ec91510a49
+  imageAlt: 86b169d4d764
 ---
 
 Winter belongs to the hall. With the Südost-Cup, we're kicking off a new indoor tournament in Berlin's southeast: a day of indoor football, fair matches, and a trophy for the best team.
