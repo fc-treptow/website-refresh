@@ -27,13 +27,15 @@ interface Props {
 const lang = (Astro.currentLocale ?? defaultLocale) as Locale;
 const t = useTranslations(lang);
 const { title, description = t.footerTagline, image: ownImage, imageAlt: ownImageAlt, noindex = false, type = 'website', published, section } = Astro.props;
-// Ohne eigenes Bild: News-Beiträge bekommen das News-Standardbild, alle anderen Seiten Wappen und
-// Vereinsname. "||" statt Vorgabewert, weil das CMS geleerte Bildfelder als "" speichern kann.
-const image = ownImage || (type === 'article' ? defaultNewsImage : defaultImage);
-const imageAlt = ownImage ? ownImageAlt : type === 'article' ? 'FC Treptow News' : 'FC Treptow';
 const dir = isRtl(lang) ? 'rtl' : 'ltr';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const bare = path.replace(new RegExp(`^/(${locales.filter((x) => x !== defaultLocale).join('|')})(?=/|$)`), '') || '/';
+// Ohne eigenes Bild: News-Beiträge und die News-Übersicht bekommen das News-Standardbild, alle
+// anderen Seiten Wappen und Vereinsname. "||" statt Vorgabewert, weil das CMS geleerte Bildfelder
+// als "" speichern kann.
+const isNews = type === 'article' || bare === '/news';
+const image = ownImage || (isNews ? defaultNewsImage : defaultImage);
+const imageAlt = ownImage ? ownImageAlt : isNews ? 'FC Treptow News' : 'FC Treptow';
 const site = Astro.site ?? new URL(Astro.url.origin);
 const abs = (p: string) => new URL(p, site).href;
 

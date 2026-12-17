@@ -5,5 +5,5 @@
 /** Startseite und alle Seiten ohne eigenes Bild: Wappen und Vereinsname */
 export const defaultImage = '/images/vorschau-standard.png';
 
-/** News-Beiträge ohne Foto */
+/** News-Übersicht und News-Beiträge ohne Foto */
 export const defaultNewsImage = '/images/vorschau-news.png';
