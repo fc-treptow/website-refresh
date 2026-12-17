@@ -13,15 +13,11 @@ noindex: false
 ---
 Der Winter gehört der Halle. Mit dem Südost-Cup starten wir ein neues Hallenturnier im Berliner Südosten: ein Tag Hallenfußball, faire Spiele und ein Pokal für das beste Team.
 
-
-
 * **Wann**: Sonntag, 17. Januar 2027
 * **Wo**: [Merlitzhalle](https://maps.app.goo.gl/4SRNCg9A22wEH6NQ8), Merlitzstraße 16, 12489 Berlin-Adlershof
-* **Für wen**: bis zu 8 Erwachsenenteams aus Berlin und Umgebung
+* **Für wen**: bis zu 8 Erwachsenenteams aus Berlin und Umgebung – *die Plätze sind begrenzt, also schnell melden!*
 * **Startgeld**: keins, die Teilnahme ist kostenlos
 * **Anmeldeschluss**: 10. Januar 2027
-
-
 
 Für Kaffee, Kuchen und Snacks sorgt der FC Treptow.
 
