@@ -68,12 +68,10 @@ const confirmTexts = {
   de: {
     subject: 'Deine Anfrage zum Probetraining beim FC Treptow',
     hello: 'Hallo,',
-    received: 'danke für deine Anfrage zum Probetraining. Sie ist bei uns angekommen, wir melden uns in den nächsten Tagen mit einem Termin.',
+    received: 'danke für deine Anfrage zum Probetraining. Hiermit bestätigen wir, dass sie bei uns angekommen ist. Wenn ein Probetraining möglich ist, melden wir uns bei dir.',
     times: 'Trainingszeiten von {team}:',
-    anyTeam: 'Wir schauen gemeinsam, welche Mannschaft zu dir passt.',
-    feedback: 'Nach ein paar Einheiten gibt dir der Trainer Rückmeldung, ob es passt.',
-    under18: 'Hinweis: Wir haben nur Herrenmannschaften (ab 18 Jahren). Wir melden uns trotzdem bei dir.',
-    amateur: 'Gut zu wissen: Wir sind ein ehrenamtlich geführter Amateurverein. Bezahlte Verträge, Hilfe beim Visum oder bei der Wohnungssuche können wir nicht bieten. Das Probetraining ist daher für Spieler, die schon in Berlin oder im Umland wohnen.',
+    under18: 'Hinweis: Wir haben nur Herrenmannschaften (ab 18 Jahren).',
+    amateur: 'Bitte beachte: Wir sind ein ehrenamtlich geführter Amateurverein. Wir zahlen keine Gehälter oder Prämien und können nicht bei Visum, Umzug oder Wohnungssuche helfen. Das Probetraining ist nur für Spieler, die schon in Berlin oder im Umland wohnen.',
     more: 'Mehr zur Mannschaft und zum Platz:',
     reply: 'Fragen? Antworte einfach auf diese E-Mail.',
     regards: 'Sportliche Grüße\nFC Treptow e.V.',
@@ -82,12 +80,10 @@ const confirmTexts = {
   en: {
     subject: 'Your trial training request at FC Treptow',
     hello: 'Hi,',
-    received: 'thanks for your trial training request. We have received it and will get back to you with a date within the next few days.',
+    received: 'thanks for your trial training request. This email confirms that we have received it. If a trial is possible, we will contact you.',
     times: 'Training times of {team}:',
-    anyTeam: 'We will figure out together which team suits you.',
-    feedback: 'After a few sessions, the coach will let you know whether it’s a fit.',
-    under18: 'Please note: we only have men’s teams (18 and over). We will still get back to you.',
-    amateur: 'Good to know: we’re a volunteer-run amateur club. We can’t offer paid contracts, visa support or help with housing, so trial training is for players who already live in Berlin or nearby.',
+    under18: 'Please note: we only have men’s teams (18 and over).',
+    amateur: 'Please note: we’re a volunteer-run amateur club. We don’t pay salaries or bonuses, and we can’t help with visas, relocation or housing. Trial training is only for players who already live in Berlin or nearby.',
     more: 'More about the team and the ground:',
     reply: 'Questions? Just reply to this email.',
     regards: 'Best regards\nFC Treptow e.V.',
@@ -96,12 +92,10 @@ const confirmTexts = {
   tr: {
     subject: 'FC Treptow deneme antrenmanı isteğin',
     hello: 'Merhaba,',
-    received: 'deneme antrenmanı isteğin için teşekkürler. İsteğin bize ulaştı, önümüzdeki günlerde bir tarihle sana dönüş yapacağız.',
+    received: 'deneme antrenmanı isteğin için teşekkürler. Bu e-posta, isteğinin bize ulaştığını onaylar. Deneme antrenmanı mümkün olursa seninle iletişime geçeriz.',
     times: '{team} antrenman saatleri:',
-    anyTeam: 'Hangi takımın sana uygun olduğuna birlikte bakacağız.',
-    feedback: 'Birkaç antrenmandan sonra antrenör uyum olup olmadığını sana bildirecek.',
-    under18: 'Not: Sadece erkek takımlarımız var (18 yaş ve üstü). Yine de sana dönüş yapacağız.',
-    amateur: 'Bilmekte fayda var: Gönüllülerin yönettiği bir amatör kulübüz. Ücretli sözleşme, vize desteği ya da konut konusunda yardım sunamıyoruz. Bu yüzden deneme antrenmanı, zaten Berlin’de veya yakın çevresinde yaşayan oyuncular içindir.',
+    under18: 'Not: Sadece erkek takımlarımız var (18 yaş ve üstü).',
+    amateur: 'Lütfen dikkat: Gönüllülerin yönettiği bir amatör kulübüz. Maaş veya prim ödemiyoruz; vize, taşınma ya da konut konusunda yardımcı olamıyoruz. Deneme antrenmanı yalnızca zaten Berlin’de veya yakın çevresinde yaşayan oyuncular içindir.',
     more: 'Takım ve saha hakkında daha fazlası:',
     reply: 'Sorun mu var? Bu e-postayı yanıtlaman yeterli.',
     regards: 'Sportif selamlar\nFC Treptow e.V.',
@@ -110,12 +104,10 @@ const confirmTexts = {
   ar: {
     subject: 'طلبك للتدريب التجريبي في نادي إف سي تريبتاو',
     hello: 'مرحبًا،',
-    received: 'شكرًا على طلبك للتدريب التجريبي. وصلنا الطلب، وسنتواصل معك خلال الأيام القادمة بموعد.',
+    received: 'شكرًا على طلبك للتدريب التجريبي. نؤكد لك بهذه الرسالة أن الطلب وصلنا. إذا كان التدريب التجريبي ممكنًا، فسنتواصل معك.',
     times: 'مواعيد تدريب {team}:',
-    anyTeam: 'سنرى معًا أي فريق يناسبك.',
-    feedback: 'بعد بضع حصص سيخبرك المدرب ما إذا كان الأمر مناسبًا.',
-    under18: 'ملاحظة: لدينا فرق رجال فقط (من 18 عامًا). سنتواصل معك على أي حال.',
-    amateur: 'معلومة مهمة: نحن نادٍ للهواة يديره متطوعون. لا يمكننا تقديم عقود مدفوعة أو المساعدة في التأشيرة أو السكن، لذلك التدريب التجريبي مخصص للاعبين الذين يقيمون بالفعل في برلين أو بالقرب منها.',
+    under18: 'ملاحظة: لدينا فرق رجال فقط (من 18 عامًا).',
+    amateur: 'يرجى الانتباه: نحن نادٍ للهواة يديره متطوعون. لا ندفع رواتب أو مكافآت، ولا يمكننا المساعدة في التأشيرة أو الانتقال أو السكن. التدريب التجريبي مخصص فقط للاعبين الذين يقيمون بالفعل في برلين أو بالقرب منها.',
     more: 'المزيد عن الفريق والملعب:',
     reply: 'لديك أسئلة؟ فقط رُد على هذه الرسالة.',
     regards: 'مع أطيب التحيات الرياضية\nFC Treptow e.V.',
@@ -124,12 +116,10 @@ const confirmTexts = {
   es: {
     subject: 'Tu solicitud de entrenamiento de prueba en el FC Treptow',
     hello: 'Hola:',
-    received: 'gracias por tu solicitud de entrenamiento de prueba. La hemos recibido y te contactaremos en los próximos días con una fecha.',
+    received: 'gracias por tu solicitud de entrenamiento de prueba. Con este correo te confirmamos que la hemos recibido. Si es posible hacer una prueba, te contactaremos.',
     times: 'Horarios de entrenamiento de {team}:',
-    anyTeam: 'Veremos juntos qué equipo encaja contigo.',
-    feedback: 'Tras unas cuantas sesiones, el entrenador te dirá si encajas.',
-    under18: 'Ten en cuenta que solo tenemos equipos masculinos (a partir de 18 años). Aun así te contactaremos.',
-    amateur: 'Bueno saberlo: somos un club amateur gestionado por voluntarios. No ofrecemos contratos remunerados, ayuda con el visado ni con la vivienda, así que el entrenamiento de prueba es para jugadores que ya viven en Berlín o cerca.',
+    under18: 'Ten en cuenta que solo tenemos equipos masculinos (a partir de 18 años).',
+    amateur: 'Importante: somos un club amateur gestionado por voluntarios. No pagamos sueldos ni primas y no podemos ayudar con el visado, la mudanza ni la vivienda. El entrenamiento de prueba es solo para jugadores que ya viven en Berlín o cerca.',
     more: 'Más sobre el equipo y el campo:',
     reply: '¿Preguntas? Responde a este correo.',
     regards: 'Saludos deportivos\nFC Treptow e.V.',
@@ -138,12 +128,10 @@ const confirmTexts = {
   fr: {
     subject: 'Votre demande de séance d’essai au FC Treptow',
     hello: 'Bonjour,',
-    received: 'merci pour votre demande de séance d’essai. Nous l’avons bien reçue et vous recontactons dans les prochains jours avec une date.',
+    received: 'merci pour votre demande de séance d’essai. Cet e-mail confirme que nous l’avons bien reçue. Si une séance d’essai est possible, nous vous contacterons.',
     times: 'Horaires d’entraînement de {team} :',
-    anyTeam: 'Nous verrons ensemble quelle équipe vous correspond.',
-    feedback: 'Après quelques séances, l’entraîneur vous dira si cela vous convient.',
-    under18: 'À noter : nous n’avons que des équipes masculines (18 ans et plus). Nous vous recontacterons quand même.',
-    amateur: 'Bon à savoir : nous sommes un club amateur géré par des bénévoles. Nous ne proposons ni contrat rémunéré, ni aide pour le visa ou le logement : la séance d’essai s’adresse donc aux joueurs qui vivent déjà à Berlin ou à proximité.',
+    under18: 'À noter : nous n’avons que des équipes masculines (18 ans et plus).',
+    amateur: 'Important : nous sommes un club amateur géré par des bénévoles. Nous ne versons ni salaire ni prime et ne pouvons pas aider pour le visa, le déménagement ou le logement. La séance d’essai s’adresse uniquement aux joueurs qui vivent déjà à Berlin ou à proximité.',
     more: 'En savoir plus sur l’équipe et le terrain :',
     reply: 'Des questions ? Répondez simplement à cet e-mail.',
     regards: 'Sportivement\nFC Treptow e.V.',
@@ -162,19 +150,16 @@ const confirmTexts = {
 export function confirmMail(r, team, teamSlug, origin) {
   const t = confirmTexts[/** @type {keyof typeof confirmTexts} */ (r.lang)] ?? confirmTexts.de;
   const prefix = r.lang === 'de' ? '' : `/${r.lang}`;
+  // Nur den Eingang bestätigen, keine sichere Rückmeldung und keinen Termin versprechen
   const lines = [t.hello, '', t.received, ''];
+  // Viele Anfragen suchen Verträge oder ein Visum; der Verein ist reiner Amateurfußball (AGENTS.md)
+  lines.push(t.amateur, '');
   if (team && team.training.length) {
     lines.push(t.times.replace('{team}', team.name));
     for (const s of team.training) lines.push(`- ${dayName(s.day, r.lang)}, ${s.from}–${s.to}`);
     lines.push('');
-  } else if (!team) {
-    lines.push(t.anyTeam, '');
   }
-  // Die Freizeit Kickers wählen nicht aus, deshalb dort kein Hinweis auf die Rückmeldung des Trainers
-  if (teamSlug !== 'freizeit-kickers') lines.push(t.feedback, '');
   if (r.age < 18) lines.push(t.under18, '');
-  // Viele Anfragen suchen Verträge oder ein Visum; der Verein ist reiner Amateurfußball (AGENTS.md)
-  lines.push(t.amateur, '');
   lines.push(t.more, team ? `${origin}${prefix}/mannschaften/${teamSlug}` : `${origin}${prefix}/mannschaften`, '');
   lines.push(t.reply, '', t.regards, '', '--', t.footer);
   return { subject: t.subject, text: lines.join('\n') };
