@@ -446,7 +446,7 @@ export const pages = {
   probetraining: {
     de: {
       metaTitle: 'Probetraining Herrenfußball Berlin | FC Treptow', metaDesc: 'Kostenloses Probetraining beim FC Treptow in Berlin-Baumschulenweg (Treptow-Köpenick), auf dem Kunstrasen der Willi-Sänger-Sportanlage. Kurz anmelden, mittrainieren, der Trainer gibt dir Rückmeldung.',
-      h1: 'Probetraining', intro: 'Kostenlos und unverbindlich. Wir melden uns innerhalb weniger Tage mit einem Termin bei dir.',
+      h1: 'Probetraining', intro: 'Kostenlos und unverbindlich. Wenn ein Probetraining möglich ist, melden wir uns bei dir.',
       name: 'Name', age: 'Alter', email: 'E-Mail', phone: 'Telefon', optional: '(optional)',
       team: 'Wunsch-Team', teamAny: 'Egal, schlagt mir ein Team vor',
       experience: 'Kurz zu dir', experienceHint: '(Position, letzte Station, Erfahrung)',
@@ -454,7 +454,7 @@ export const pages = {
       contactWay: 'Wie sollen wir dich erreichen?', contactEmail: 'E-Mail', contactPhone: 'Anruf', contactWhatsapp: 'WhatsApp', privacy: 'Ich habe die {link} gelesen.', privacyLink: 'Datenschutzerklärung',
       errorMsg: 'Bitte prüfe die markierten Felder.', submit: 'Anfrage senden',
       sending: 'Wird gesendet …', sendFailed: 'Das hat nicht geklappt. Bitte schreib uns direkt an {email}.',
-      successTitle: 'Anfrage ist raus', successText: 'Danke! Du bekommst gleich eine Bestätigung per E-Mail. Wir melden uns in den nächsten Tagen mit einem Termin.',
+      successTitle: 'Anfrage ist raus', successText: 'Danke! Du bekommst gleich eine Bestätigung per E-Mail. Wenn ein Probetraining möglich ist, melden wir uns bei dir.',
       sideTitle: 'So läuft es ab',
       sideItems: [
         'Training am {days} ab {from} Uhr auf dem Kunstrasen der Willi-Sänger-Sportanlage.',
@@ -466,7 +466,7 @@ export const pages = {
     },
     en: {
       metaTitle: 'Men’s Football Trial Training Berlin | FC Treptow', metaDesc: 'Free trial training at FC Treptow in Berlin-Baumschulenweg (Treptow-Köpenick), on the artificial pitch at the Willi-Sänger sports ground. Sign up, train with us, the coach gives you feedback.',
-      h1: 'Trial training', intro: 'Free and no obligation. We’ll get back to you within a few days with a date.',
+      h1: 'Trial training', intro: 'Free and no obligation. If a trial is possible, we will contact you.',
       name: 'Name', age: 'Age', email: 'Email', phone: 'Phone', optional: '(optional)',
       team: 'Preferred team', teamAny: 'No preference, suggest a team',
       experience: 'A little about you', experienceHint: '(position, last club, experience)',
@@ -474,7 +474,7 @@ export const pages = {
       contactWay: 'How should we reach you?', contactEmail: 'Email', contactPhone: 'Call', contactWhatsapp: 'WhatsApp', privacy: 'I have read the {link}.', privacyLink: 'privacy policy',
       errorMsg: 'Please check the highlighted fields.', submit: 'Send request',
       sending: 'Sending …', sendFailed: 'That did not work. Please email us directly at {email}.',
-      successTitle: 'Request sent', successText: 'Thanks! You’ll get a confirmation email shortly. We’ll get back to you with a date within the next few days.',
+      successTitle: 'Request sent', successText: 'Thanks! You’ll get a confirmation email shortly. If a trial is possible, we will contact you.',
       sideTitle: 'How it works',
       sideItems: [
         'Training on {days} from {from} on the artificial turf at the Willi-Sänger sports ground.',
@@ -486,7 +486,7 @@ export const pages = {
     },
     tr: {
       metaTitle: 'Berlin’de Futbol Deneme Antrenmanı | FC Treptow', metaDesc: 'Berlin-Baumschulenweg’de (Treptow-Köpenick) FC Treptow’da ücretsiz deneme antrenmanı, Willi-Sänger spor tesisinin suni çim sahasında. Kayıt ol, antrenmana katıl, antrenör sana geri bildirim verir.',
-      h1: 'Deneme antrenmanı', intro: 'Ücretsiz ve taahhütsüz. Birkaç gün içinde bir tarihle sana dönüş yaparız.',
+      h1: 'Deneme antrenmanı', intro: 'Ücretsiz ve taahhütsüz. Deneme antrenmanı mümkün olursa seninle iletişime geçeriz.',
       name: 'Ad', age: 'Yaş', email: 'E-posta', phone: 'Telefon', optional: '(isteğe bağlı)',
       team: 'Tercih edilen takım', teamAny: 'Fark etmez, bana bir takım önerin',
       experience: 'Kendinden kısaca bahset', experienceHint: '(mevki, son kulüp, deneyim)',
@@ -494,7 +494,7 @@ export const pages = {
       contactWay: 'Sana nasıl ulaşalım?', contactEmail: 'E-posta', contactPhone: 'Telefon', contactWhatsapp: 'WhatsApp', privacy: '{link} okudum.', privacyLink: 'Gizlilik politikasını',
       errorMsg: 'Lütfen işaretli alanları kontrol et.', submit: 'İsteği gönder',
       sending: 'Gönderiliyor …', sendFailed: 'Bu işe yaramadı. Lütfen doğrudan {email} adresine yaz.',
-      successTitle: 'İstek gönderildi', successText: 'Teşekkürler! Birazdan e-posta ile bir onay alacaksın. Önümüzdeki günlerde bir tarihle sana dönüş yapacağız.',
+      successTitle: 'İstek gönderildi', successText: 'Teşekkürler! Birazdan e-posta ile bir onay alacaksın. Deneme antrenmanı mümkün olursa seninle iletişime geçeriz.',
       sideTitle: 'Nasıl işliyor',
       sideItems: [
         'Antrenman: {days}, saat {from} itibarıyla, Willi-Sänger spor tesisindeki suni çim sahada.',
@@ -506,7 +506,7 @@ export const pages = {
     },
     ar: {
       metaTitle: 'تدريب تجريبي لكرة القدم للرجال في برلين | FC Treptow', metaDesc: 'تدريب تجريبي مجاني في نادي إف سي تريبتاو في برلين-باومشولنفيغ (تريبتو-كوبينيك)، على الملعب الصناعي في منشأة فيلي زانغر الرياضية. سجّل، تدرّب معنا، ويعطيك المدرب رأيه.',
-      h1: 'التدريب التجريبي', intro: 'مجاني وبدون التزام. سنتواصل معك خلال أيام قليلة بموعد محدد.',
+      h1: 'التدريب التجريبي', intro: 'مجاني وبدون التزام. إذا كان التدريب التجريبي ممكنًا، فسنتواصل معك.',
       name: 'الاسم', age: 'العمر', email: 'البريد الإلكتروني', phone: 'الهاتف', optional: '(اختياري)',
       team: 'الفريق المفضل', teamAny: 'لا يهم، اقترحوا عليّ فريقًا',
       experience: 'نبذة عنك', experienceHint: '(المركز، آخر نادٍ، الخبرة)',
@@ -514,7 +514,7 @@ export const pages = {
       contactWay: 'كيف نتواصل معك؟', contactEmail: 'البريد الإلكتروني', contactPhone: 'مكالمة', contactWhatsapp: 'واتساب', privacy: 'لقد قرأت {link}.', privacyLink: 'سياسة الخصوصية',
       errorMsg: 'يرجى التحقق من الحقول المحددة.', submit: 'إرسال الطلب',
       sending: 'جارٍ الإرسال …', sendFailed: 'لم تنجح العملية. يرجى مراسلتنا مباشرة على {email}.',
-      successTitle: 'تم إرسال الطلب', successText: 'شكرًا! ستصلك رسالة تأكيد عبر البريد الإلكتروني قريبًا. سنتواصل معك خلال الأيام القادمة بموعد.',
+      successTitle: 'تم إرسال الطلب', successText: 'شكرًا! ستصلك رسالة تأكيد عبر البريد الإلكتروني قريبًا. إذا كان التدريب التجريبي ممكنًا، فسنتواصل معك.',
       sideTitle: 'كيف تسير العملية',
       sideItems: [
         'التدريب أيام {days} بدءًا من الساعة {from} على الملعب الصناعي في منشأة فيلي زانغر الرياضية.',
@@ -526,7 +526,7 @@ export const pages = {
     },
     es: {
       metaTitle: 'Prueba de fútbol masculino en Berlín | FC Treptow', metaDesc: 'Entrenamiento de prueba gratuito en el FC Treptow, en Berlín-Baumschulenweg (Treptow-Köpenick), en el césped artificial de la instalación Willi-Sänger. Apúntate, entrena con nosotros y el entrenador te da su opinión.',
-      h1: 'Entrenamiento de prueba', intro: 'Gratuito y sin compromiso. Te contactaremos en pocos días con una fecha.',
+      h1: 'Entrenamiento de prueba', intro: 'Gratuito y sin compromiso. Si es posible hacer una prueba, te contactaremos.',
       name: 'Nombre', age: 'Edad', email: 'Correo electrónico', phone: 'Teléfono', optional: '(opcional)',
       team: 'Equipo preferido', teamAny: 'Da igual, proponedme un equipo',
       experience: 'Cuéntanos brevemente sobre ti', experienceHint: '(posición, último club, experiencia)',
@@ -534,7 +534,7 @@ export const pages = {
       contactWay: '¿Cómo te contactamos?', contactEmail: 'Correo', contactPhone: 'Llamada', contactWhatsapp: 'WhatsApp', privacy: 'He leído la {link}.', privacyLink: 'política de privacidad',
       errorMsg: 'Revisa los campos marcados.', submit: 'Enviar solicitud',
       sending: 'Enviando …', sendFailed: 'No ha funcionado. Escríbenos directamente a {email}.',
-      successTitle: 'Solicitud enviada', successText: '¡Gracias! En breve recibirás un correo de confirmación. Te contactaremos en los próximos días con una fecha.',
+      successTitle: 'Solicitud enviada', successText: '¡Gracias! En breve recibirás un correo de confirmación. Si es posible hacer una prueba, te contactaremos.',
       sideTitle: 'Cómo funciona',
       sideItems: [
         'Entrenamiento los {days} desde las {from} en el césped artificial de la instalación deportiva Willi-Sänger.',
@@ -546,7 +546,7 @@ export const pages = {
     },
     fr: {
       metaTitle: 'Séance d’essai football masculin Berlin | FC Treptow', metaDesc: 'Séance d’essai gratuite au FC Treptow à Berlin-Baumschulenweg (Treptow-Köpenick), sur le synthétique du complexe Willi-Sänger. Inscris-toi, entraîne-toi avec nous, l’entraîneur te fait un retour.',
-      h1: 'Séance d’essai', intro: 'Gratuit et sans engagement. Nous vous recontactons sous quelques jours avec une date.',
+      h1: 'Séance d’essai', intro: 'Gratuit et sans engagement. Si une séance d’essai est possible, nous vous contacterons.',
       name: 'Nom', age: 'Âge', email: 'E-mail', phone: 'Téléphone', optional: '(facultatif)',
       team: 'Équipe souhaitée', teamAny: 'Peu importe, proposez-moi une équipe',
       experience: 'Un mot sur vous', experienceHint: '(poste, dernier club, expérience)',
@@ -554,7 +554,7 @@ export const pages = {
       contactWay: 'Comment vous joindre ?', contactEmail: 'E-mail', contactPhone: 'Appel', contactWhatsapp: 'WhatsApp', privacy: 'J’ai lu la {link}.', privacyLink: 'politique de confidentialité',
       errorMsg: 'Merci de vérifier les champs signalés.', submit: 'Envoyer la demande',
       sending: 'Envoi en cours …', sendFailed: 'Cela n’a pas fonctionné. Écrivez-nous directement à {email}.',
-      successTitle: 'Demande envoyée', successText: 'Merci ! Vous allez recevoir un e-mail de confirmation. Nous vous recontactons dans les prochains jours avec une date.',
+      successTitle: 'Demande envoyée', successText: 'Merci ! Vous allez recevoir un e-mail de confirmation. Si une séance d’essai est possible, nous vous contacterons.',
       sideTitle: 'Comment ça se passe',
       sideItems: [
         'Entraînement le {days} à partir de {from} sur le synthétique du complexe sportif Willi-Sänger.',
