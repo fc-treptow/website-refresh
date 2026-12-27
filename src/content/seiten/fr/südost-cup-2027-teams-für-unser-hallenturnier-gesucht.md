@@ -1,26 +1,25 @@
 ---
 title: "Coupe Südost 2027 : Équipes recherchées pour notre tournoi en salle"
 intro: |-
-  Le 17 janvier 2027, le FC Treptow vous invite au premier Coupe Südost dans la Merlitzhalle Adlershof. Le tournoi est ouvert aux équipes de Berlin et des environs.
+  --- TOUS LES PLACES SONT PRISES ---
 
-  Inscription jusqu'au 10 janvier.
+  Le 17 janvier 2027, le FC Treptow organise la première édition du Südost-Cup dans la Merlitzhalle Adlershof. Le tournoi est ouvert aux équipes de Berlin et des environs.
+imageAlt: Tournoi en salle FC Treptow Südost-Cup 2027
 quelle:
   title: 593aeb8fb551
-  intro: 89bc66521eb2
-  body: 0f79a193093a
+  intro: ab730e90a01a
+  body: 7ed1b356299a
+  imageAlt: 86b169d4d764
 ---
 
-L'hiver est à la salle. Avec le Coupe Südost, nous lançons un nouveau tournoi en salle dans le sud-est de Berlin : une journée de foot en salle, des matchs fair-play et un trophée pour la meilleure équipe.
+L'hiver, c'est la saison de la salle. Avec le Südost-Cup, on lance un nouveau tournoi en salle dans le sud-est de Berlin : une journée de foot en salle, des matchs fair-play et une coupe pour la meilleure équipe.
 
-
-
-* **Quand** : dimanche 17 janvier 2027 - Coup d'envoi à 11h
-* **Où** : Merlitzhalle, Merlitzstraße 16, 12489 Berlin-Adlershof
-* **Pour qui** : équipes adultes de Berlin et des environs
+* **Quand** : dimanche 17 janvier 2027
+* **Où** : [Merlitzhalle](https://maps.app.goo.gl/4SRNCg9A22wEH6NQ8), Merlitzstraße 16, 12489 Berlin-Adlershof
+* **Pour qui** : jusqu'à 8 équipes adultes de Berlin et des environs – *les places sont limitées, alors inscris-toi vite !*
+* **Frais d'inscription** : aucun, la participation est gratuite
 * **Date limite d'inscription** : 10 janvier 2027
 
+Le FC Treptow s'occupe du café, des gâteaux et des snacks.
 
-
-Vous voulez participer avec votre équipe ? Inscrivez-vous avant le 10 janvier à frank@fc-treptow.de 
-
-Tous les détails sur le mode de jeu et le déroulement vous seront envoyés à temps avant le tournoi.
+Le planning précis des matchs et le mode du tournoi seront envoyés à toutes les équipes dès que la liste des participants sera fixée.

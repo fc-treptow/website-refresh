@@ -1,26 +1,25 @@
 ---
 title: "Güneydoğu Kupası 2027: Salon turnuvamız için takımlar aranıyor"
 intro: |-
-  17 Ocak 2027'de FC Treptow, Merlitzhalle Adlershof'ta ilk Güneydoğu Kupası'na davet ediyor. Turnuva Berlin ve çevresinden takımlara açık.
+  --- TÜM KONTENJANLAR DOLDU ---
 
-  Kayıt için son tarih 10 Ocak.
+  17 Ocak 2027'de FC Treptow, Merlitzhalle Adlershof'ta ilk Südost-Cup'a ev sahipliği yapıyor. Turnuva, Berlin ve çevresinden takımlara açık.
+imageAlt: FC Treptow Südost-Cup Salon Turnuvası 2027
 quelle:
   title: 593aeb8fb551
-  intro: 89bc66521eb2
-  body: 0f79a193093a
+  intro: ab730e90a01a
+  body: 7ed1b356299a
+  imageAlt: 86b169d4d764
 ---
 
-Kış, salonun mevsimidir. Güneydoğu Kupası ile Berlin güneydoğusunda yeni bir salon turnuvasına başlıyoruz: bir gün salon futbolu, fair play maçlar ve en iyi takım için bir kupa.
+Kış mevsimi salonun zamanı. Südost-Cup ile Berlin'in güneydoğusunda yeni bir salon turnuvası başlatıyoruz: bir gün salon futbolu, adil maçlar ve en iyi takım için bir kupa.
 
+* **Ne zaman**: Pazar, 17 Ocak 2027
+* **Nerede**: [Merlitzhalle](https://maps.app.goo.gl/4SRNCg9A22wEH6NQ8), Merlitzstraße 16, 12489 Berlin-Adlershof
+* **Kimler için**: Berlin ve çevresinden en fazla 8 yetişkin takım – *kontenjanlar sınırlı, acele et!*
+* **Katılım ücreti**: yok, katılım ücretsiz
+* **Son başvuru tarihi**: 10 Ocak 2027
 
+Kahve, kek ve atıştırmalıklar FC Treptow tarafından sağlanacak.
 
-* **Ne zaman**: Pazar, 17 Ocak 2027 - Başlama 11:00
-* **Nerede**: Merlitzhalle, Merlitzstraße 16, 12489 Berlin-Adlershof
-* **Kimler için**: Berlin ve çevresinden yetişkin takımlar
-* **Kayıt son tarihi**: 10 Ocak 2027
-
-
-
-Takımınla katılmak ister misin? 10 Ocak'a kadar frank@fc-treptow.de adresine yaz.
-
-Turnuva öncesinde format ve süreçle ilgili tüm detayları zamanında göndeririz.
+Kesin maç programı ve turnuva formatını, katılımcı takımlar belli olur olmaz herkese göndereceğiz.
