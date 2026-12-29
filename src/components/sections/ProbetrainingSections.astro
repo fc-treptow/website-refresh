@@ -50,7 +50,8 @@ const box = 'h-5 w-5 shrink-0 accent-club';
         </div>
         <div class="flex flex-col gap-2">
           <label for="phone" class={label}>{t.phone} <span id="phone-optional" class="font-normal text-ink-soft">{t.optional}</span></label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength={limits.phone} pattern="\+?[0-9 \(\)\/\-]{6,20}" aria-describedby="phone-hint" class={field} />
+          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength={limits.phone} pattern="(\+|00)[1-9][0-9 \(\)\/\-]{6,18}" aria-describedby="phone-format phone-hint" class={field} />
+          <p id="phone-format" class="text-sm text-ink-soft">{t.phoneFormat}</p>
           <p id="phone-hint" class="hidden text-sm text-ink-soft">{t.phoneNeeded}</p>
         </div>
 
@@ -90,7 +91,7 @@ const box = 'h-5 w-5 shrink-0 accent-club';
 
         <div class="sm:col-span-2">
           <altcha-widget challenge="/api/altcha" auto="onload" display="invisible" name="altcha" language={lang}></altcha-widget>
-          <p id="trial-error" class="mb-4 hidden text-sm font-semibold text-club" role="alert" data-validation={t.errorMsg} data-failure={t.sendFailed} data-phone={t.phoneNeeded} data-links={t.noLinks}>{t.errorMsg}</p>
+          <p id="trial-error" class="mb-4 hidden text-sm font-semibold text-club" role="alert" data-validation={t.errorMsg} data-failure={t.sendFailed} data-phone={t.phoneNeeded} data-phone-format={t.phoneFormat} data-links={t.noLinks}>{t.errorMsg}</p>
           <button id="trial-submit" type="submit" data-sending={t.sending} class="group inline-flex min-h-12 items-center gap-3 rounded-full bg-club py-1.5 ps-6 pe-1.5 text-[15px] font-semibold text-white transition-[background-color,transform] duration-200 ease-(--ease-club) hover:bg-club-deep active:scale-[0.97] disabled:opacity-60">
             <span data-label>{t.submit}</span>
             <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition-transform duration-300 ease-(--ease-club) group-hover:translate-x-0.5"><Icon name="arrow" size={18} /></span>
@@ -98,10 +99,17 @@ const box = 'h-5 w-5 shrink-0 accent-club';
         </div>
       </form>
 
-      <div id="trial-done" class="hidden border-y border-ink py-10" role="status" tabindex="-1">
+      <div id="trial-done" class="hidden scroll-mt-28 outline-none border-y border-ink py-10" role="status" tabindex="-1">
         <span class="flex h-12 w-12 items-center justify-center rounded-full bg-club text-white"><Icon name="check" size={22} /></span>
         <h2 class="display mt-6 text-4xl">{t.successTitle}</h2>
         <p class="mt-3 max-w-md text-lg leading-relaxed text-ink-soft">{t.successText}</p>
+      </div>
+
+      <!-- Abgeschickt von außerhalb der EU, des EWR und der Schweiz (src/lib/trialRegion.mjs) -->
+      <div id="trial-region" class="hidden scroll-mt-28 outline-none border-y border-ink py-10" role="status" tabindex="-1">
+        <h2 class="display text-4xl">{t.regionTitle}</h2>
+        <p class="mt-3 max-w-xl text-lg leading-relaxed text-ink-soft">{t.regionText}</p>
+        <p class="mt-4 max-w-xl leading-relaxed text-ink-soft">{t.regionTravel}</p>
       </div>
     </div>
 
@@ -178,6 +186,19 @@ const box = 'h-5 w-5 shrink-0 accent-club';
     });
   }
 
+  /** Nummer fehlt oder hat keine Ländervorwahl */
+  const phoneError = () => (phone?.value.trim() ? err?.dataset.phoneFormat : err?.dataset.phone);
+
+  /** Ersetzt das Formular durch Bestätigung oder Hinweis. */
+  function showPanel(id: string) {
+    const panel = document.getElementById(id);
+    form?.classList.add('hidden');
+    panel?.classList.remove('hidden');
+    // Unter die feste Kopfzeile scrollen, sonst verdeckt sie die Überschrift
+    panel?.focus({ preventScroll: true });
+    panel?.scrollIntoView({ block: 'start' });
+  }
+
   function showError(text: string, fieldId?: string) {
     if (!err) return;
     err.textContent = text;
@@ -194,7 +215,7 @@ const box = 'h-5 w-5 shrink-0 accent-club';
     const invalid = invalids[0];
     if (invalid) {
       invalids.forEach((el) => el.setAttribute('aria-invalid', 'true'));
-      showError(invalid === phone && phone?.required && !phone.value ? err!.dataset.phone ?? '' : err!.dataset.validation ?? '', invalid.id);
+      showError((invalid === phone ? phoneError() : err!.dataset.validation) ?? '', invalid.id);
       return;
     }
     err?.classList.add('hidden');
@@ -216,13 +237,14 @@ const box = 'h-5 w-5 shrink-0 accent-club';
         lang: form.dataset.lang,
         altcha: await altchaPayload(),
       });
-      const done = document.getElementById('trial-done');
-      form.classList.add('hidden');
-      done?.classList.remove('hidden');
-      done?.focus();
+      showPanel('trial-done');
     } catch (error) {
-      if (error instanceof FormError && error.code === 'validation') {
-        const text = error.field === 'experience' ? err!.dataset.links : error.field === 'phone' ? err!.dataset.phone : err!.dataset.validation;
+      if (error instanceof FormError && error.code === 'region') {
+        // Der Einleitungssatz verspricht eine Rückmeldung, das stimmt hier nicht
+        document.querySelector('main h1 ~ p')?.classList.add('hidden');
+        showPanel('trial-region');
+      } else if (error instanceof FormError && error.code === 'validation') {
+        const text = error.field === 'experience' ? err!.dataset.links : error.field === 'phone' ? phoneError() : err!.dataset.validation;
         showError(text ?? '', error.field);
       } else {
         showError((err!.dataset.failure ?? '').replace('{email}', decodeEmail(form.dataset.to ?? '')));

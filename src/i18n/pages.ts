@@ -455,6 +455,9 @@ export const pages = {
       errorMsg: 'Bitte prüfe die markierten Felder.', submit: 'Anfrage senden',
       sending: 'Wird gesendet …', sendFailed: 'Das hat nicht geklappt. Bitte schreib uns direkt an {email}.',
       successTitle: 'Anfrage ist raus', successText: 'Danke! Du bekommst gleich eine Bestätigung per E-Mail. Wir melden uns in den nächsten Tagen mit einem Termin.',
+      phoneFormat: 'Bitte mit Ländervorwahl, z. B. +49 176 …',
+      regionTitle: 'Das passt leider nicht', regionText: 'Danke für dein Interesse am FC Treptow. Wir können deine Anfrage nicht annehmen, weil sie aus dem Ausland kommt. Probetraining gibt es bei uns nur für Spieler, die schon in Berlin oder im Umland wohnen. Einladungen, Hilfe beim Visum oder bezahlte Verträge können wir nicht bieten.',
+      regionTravel: 'Du wohnst schon hier und bist nur unterwegs oder nutzt ein VPN? Dann schick die Anfrage noch einmal, wenn du zurück bist, und schalte das VPN dafür aus.',
       sideTitle: 'So läuft es ab',
       sideItems: [
         'Training am {days} ab {from} Uhr auf dem Kunstrasen der Willi-Sänger-Sportanlage.',
@@ -475,6 +478,9 @@ export const pages = {
       errorMsg: 'Please check the highlighted fields.', submit: 'Send request',
       sending: 'Sending …', sendFailed: 'That did not work. Please email us directly at {email}.',
       successTitle: 'Request sent', successText: 'Thanks! You’ll get a confirmation email shortly. We’ll get back to you with a date within the next few days.',
+      phoneFormat: 'Please include the country code, e.g. +49 176 …',
+      regionTitle: 'Sorry, this isn’t possible', regionText: 'Thanks for your interest in FC Treptow. We can’t accept your request because it was sent from abroad. We only offer trial training to players who already live in Berlin or nearby. We can’t provide invitation letters, visa support or paid contracts.',
+      regionTravel: 'Already living here and just travelling or using a VPN? Send your request again when you’re back, with the VPN switched off.',
       sideTitle: 'How it works',
       sideItems: [
         'Training on {days} from {from} on the artificial turf at the Willi-Sänger sports ground.',
@@ -495,6 +501,9 @@ export const pages = {
       errorMsg: 'Lütfen işaretli alanları kontrol et.', submit: 'İsteği gönder',
       sending: 'Gönderiliyor …', sendFailed: 'Bu işe yaramadı. Lütfen doğrudan {email} adresine yaz.',
       successTitle: 'İstek gönderildi', successText: 'Teşekkürler! Birazdan e-posta ile bir onay alacaksın. Önümüzdeki günlerde bir tarihle sana dönüş yapacağız.',
+      phoneFormat: 'Lütfen ülke koduyla yaz, örn. +49 176 …',
+      regionTitle: 'Maalesef bu mümkün değil', regionText: 'FC Treptow’a ilgin için teşekkürler. İsteğin yurt dışından gönderildiği için kabul edemiyoruz. Deneme antrenmanı yalnızca zaten Berlin’de veya yakın çevresinde yaşayan oyuncular içindir. Davet mektubu, vize desteği veya ücretli sözleşme sunamıyoruz.',
+      regionTravel: 'Zaten burada yaşıyorsun da sadece seyahatte misin ya da VPN mi kullanıyorsun? O zaman döndüğünde VPN’i kapatıp isteğini tekrar gönder.',
       sideTitle: 'Nasıl işliyor',
       sideItems: [
         'Antrenman: {days}, saat {from} itibarıyla, Willi-Sänger spor tesisindeki suni çim sahada.',
@@ -515,6 +524,9 @@ export const pages = {
       errorMsg: 'يرجى التحقق من الحقول المحددة.', submit: 'إرسال الطلب',
       sending: 'جارٍ الإرسال …', sendFailed: 'لم تنجح العملية. يرجى مراسلتنا مباشرة على {email}.',
       successTitle: 'تم إرسال الطلب', successText: 'شكرًا! ستصلك رسالة تأكيد عبر البريد الإلكتروني قريبًا. سنتواصل معك خلال الأيام القادمة بموعد.',
+      phoneFormat: 'يرجى كتابة الرقم مع رمز البلد، مثل ‎+49 176 …',
+      regionTitle: 'عذرًا، هذا غير ممكن', regionText: 'شكرًا لاهتمامك بنادي إف سي تريبتاو. لا يمكننا قبول طلبك لأنه أُرسل من خارج ألمانيا. التدريب التجريبي مخصص فقط للاعبين الذين يقيمون بالفعل في برلين أو بالقرب منها. لا يمكننا تقديم دعوات أو المساعدة في التأشيرة أو عقود مدفوعة.',
+      regionTravel: 'هل تقيم هنا بالفعل ولكنك مسافر أو تستخدم VPN؟ أرسل طلبك مرة أخرى بعد عودتك، مع إيقاف VPN.',
       sideTitle: 'كيف تسير العملية',
       sideItems: [
         'التدريب أيام {days} بدءًا من الساعة {from} على الملعب الصناعي في منشأة فيلي زانغر الرياضية.',
@@ -535,6 +547,9 @@ export const pages = {
       errorMsg: 'Revisa los campos marcados.', submit: 'Enviar solicitud',
       sending: 'Enviando …', sendFailed: 'No ha funcionado. Escríbenos directamente a {email}.',
       successTitle: 'Solicitud enviada', successText: '¡Gracias! En breve recibirás un correo de confirmación. Te contactaremos en los próximos días con una fecha.',
+      phoneFormat: 'Con prefijo internacional, p. ej. +49 176 …',
+      regionTitle: 'Lo sentimos, no es posible', regionText: 'Gracias por tu interés en el FC Treptow. No podemos aceptar tu solicitud porque se envió desde el extranjero. El entrenamiento de prueba es solo para jugadores que ya viven en Berlín o cerca. No podemos ofrecer cartas de invitación, ayuda con el visado ni contratos remunerados.',
+      regionTravel: '¿Ya vives aquí y solo estás de viaje o usas una VPN? Envía la solicitud de nuevo cuando vuelvas, con la VPN desactivada.',
       sideTitle: 'Cómo funciona',
       sideItems: [
         'Entrenamiento los {days} desde las {from} en el césped artificial de la instalación deportiva Willi-Sänger.',
@@ -555,6 +570,9 @@ export const pages = {
       errorMsg: 'Merci de vérifier les champs signalés.', submit: 'Envoyer la demande',
       sending: 'Envoi en cours …', sendFailed: 'Cela n’a pas fonctionné. Écrivez-nous directement à {email}.',
       successTitle: 'Demande envoyée', successText: 'Merci ! Vous allez recevoir un e-mail de confirmation. Nous vous recontactons dans les prochains jours avec une date.',
+      phoneFormat: 'Avec l’indicatif du pays, p. ex. +49 176 …',
+      regionTitle: 'Désolé, ce n’est pas possible', regionText: 'Merci de votre intérêt pour le FC Treptow. Nous ne pouvons pas accepter votre demande, car elle a été envoyée depuis l’étranger. La séance d’essai s’adresse uniquement aux joueurs qui vivent déjà à Berlin ou à proximité. Nous ne pouvons proposer ni lettre d’invitation, ni aide pour le visa, ni contrat rémunéré.',
+      regionTravel: 'Vous habitez déjà ici et vous êtes simplement en voyage, ou vous utilisez un VPN ? Renvoyez votre demande à votre retour, avec le VPN désactivé.',
       sideTitle: 'Comment ça se passe',
       sideItems: [
         'Entraînement le {days} à partir de {from} sur le synthétique du complexe sportif Willi-Sänger.',

@@ -165,6 +165,20 @@ Das Formular unter /probetraining schickt die Anfrage an die Vercel-Funktion
 2. **Eingangsbestätigung** an die angegebene Adresse, in der Sprache der Seite. Antworten darauf
    landen bei kontakt@.
 
+**Auslandsfilter:** Der Server prüft, aus welchem Land abgeschickt wird (`src/lib/trialRegion.mjs`).
+
+| Abgeschickt aus | Was passiert |
+| --- | --- |
+| Deutschland oder unbekannt | wie oben |
+| EU, EWR, Schweiz | wie oben, Betreff „Probetraining: [Ausland] …“ |
+| allen anderen Ländern | Hinweis auf der Seite, keine E-Mail an den Verein, keine Bestätigung |
+
+Blockierte Anfragen liegen im Postfach noreply@. Montags zwischen 6 und 7 Uhr UTC schickt
+`api/auslandsbericht.mjs` (Vercel Cron, `vercel.json`) eine Liste an **webmaster@** und verschiebt sie
+in den Papierkorb. Der Bericht kommt auch bei null Anfragen. **Bleibt er aus:** in Vercel unter Logs
+nach `auslandsbericht:` suchen. Berichte nach sechs Monaten löschen. Der Ordner Posteingang in
+noreply@ darf für diese Mails keinen Filter haben, der sie archiviert oder weiterleitet.
+
 Gespeichert wird nichts auf der Website. Alle Anfragen sammeln sich bei kontakt@ unter dem
 Gmail-Label **Probetraining** (Filter: von noreply@, Betreff „Probetraining:“). Den Stand pflegt man
 mit den Unter-Labels Neu, Kontaktiert, Termin, Mitglied, Abgesagt.
@@ -183,6 +197,8 @@ drei Sekunden, nur Anfragen von der eigenen Seite, keine Links im Freitext.
 | `SMTP_USER` | noreply@fc-treptow.de |
 | `SMTP_PASS` | App-Passwort von noreply@ (myaccount.google.com/apppasswords) |
 | `ALTCHA_HMAC_KEY` | lange Zufallszeichenkette, z. B. aus `openssl rand -hex 32` |
+| `CRON_SECRET` | lange Zufallszeichenkette, Pflicht für den Wochenbericht |
+| `REPORT_TO` | optional, Standard webmaster@fc-treptow.de |
 | `MAIL_TO` | optional, Standard kontakt@fc-treptow.de |
 | `SMTP_HOST` | optional, Standard smtp.gmail.com |
 | `ALTCHA_DIFFICULTY` | optional, Standard 5000; höher, wenn trotzdem Spam ankommt |

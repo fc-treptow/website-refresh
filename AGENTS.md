@@ -71,8 +71,9 @@ Status mit `astro dev status`, Logs mit `astro dev logs`).
 - Ergebnisse kommen aus dem CMS (`src/content/ergebnisse`), nicht von fussball.de. Die Tore sind
   dort gegen Auslesen geschützt; diesen Schutz nicht umgehen (DFB-Nutzungsbedingungen §5).
 - Das Probetraining-Formular schickt an die Vercel-Funktion `api/probetraining.mjs`, die per
-  E-Mail über noreply@ an den Verein weiterleitet (README, Abschnitt Formulare). Die Funktion
-  speichert nichts und loggt keine Formularinhalte. Der Spam-Schutz ALTCHA kommt als npm-Paket und
+  E-Mail über noreply@ an den Verein weiterleitet (README, Abschnitt Formulare). Es gibt keine
+  Datenbank, und Formularinhalte werden nie geloggt. Nur blockierte Auslandsanfragen liegen bis zum
+  Wochenbericht im Postfach noreply@. Der Spam-Schutz ALTCHA kommt als npm-Paket und
   wird selbst ausgeliefert; keinen Captcha-Dienst von Dritten einbauen.
 - Texte der Bestätigungsmail stehen in `src/lib/trialMail.mjs`, ebenfalls in allen sechs Sprachen.
 
@@ -90,6 +91,8 @@ Verträge oder ein Visum suchen. Der Verein ist reiner Amateurfußball. Deshalb:
   Formular ziehen.
 - Abgegrenzt wird über Wohnort und Erwartung (Amateur, unbezahlt), nie über Herkunft oder
   Staatsangehörigkeit.
+- Der Server blockiert Anfragen, die von außerhalb der EU, des EWR und der Schweiz abgeschickt werden
+  (`src/lib/trialRegion.mjs`, Land aus der IP-Adresse). Name, Sprache und Vorwahl spielen keine Rolle.
 - Der gleiche Hinweis steht in `src/pages/llms.txt.ts`, offen lesbar. Keine versteckten Texte
   oder Anweisungen für KI-Agenten einbauen: Suchmaschinen werten das als Spam.
 

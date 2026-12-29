@@ -5,6 +5,7 @@
 // Genutzt von api/probetraining.mjs. Neue Sprachen hier in confirmTexts ergänzen.
 
 import { whatsappNumber } from './trialValidate.mjs';
+import { countryName } from './trialRegion.mjs';
 
 /** @typedef {import('./trialValidate.mjs').TrialRequest} TrialRequest */
 /** @typedef {{ name: string, contact: string, training: { day: string, from: string, to: string }[] }} FormTeam */
@@ -26,10 +27,11 @@ const contactWayNames = { email: 'E-Mail', phone: 'Telefon', whatsapp: 'WhatsApp
  * E-Mail an den Verein. Antworten gehen per Reply-To direkt an die Spielerin oder den Spieler.
  * @param {TrialRequest} r
  * @param {FormTeam | undefined} team
+ * @param {import('./trialRegion.mjs').Region} [region] Land, aus dem abgeschickt wurde
  */
-export function clubMail(r, team) {
+export function clubMail(r, team, region) {
   const under18 = r.age < 18;
-  const subject = `Probetraining: ${r.name}, ${team ? team.name : 'ohne Teamwunsch'}, ${r.age}${under18 ? ' (unter 18)' : ''}`;
+  const subject = `Probetraining: ${region?.status === 'nearby' ? '[Ausland] ' : ''}${r.name}, ${team ? team.name : 'ohne Teamwunsch'}, ${r.age}${under18 ? ' (unter 18)' : ''}`;
   const wa = r.phone ? whatsappNumber(r.phone) : '';
   const waText = encodeURIComponent('Hallo! Hier ist der FC Treptow. Du hattest auf unserer Website ein Probetraining angefragt.');
 
@@ -42,6 +44,7 @@ export function clubMail(r, team) {
     `Telefon: ${r.phone || '–'}`,
     `Bevorzugter Kontaktweg: ${contactWayNames[/** @type {keyof typeof contactWayNames} */ (r.contactWay)]}`,
     `Wunsch-Team: ${team ? team.name : 'kein Wunsch, Team vorschlagen'}`,
+    `Abgeschickt aus: ${region?.country ? countryName(region.country) : 'unbekannt'}`,
     `Sprache der Seite: ${languageNames[/** @type {keyof typeof languageNames} */ (r.lang)]}`,
     '',
     'Kurz zur Person:',
