@@ -2,7 +2,9 @@
 // über das Google-Workspace-Konto noreply@ (SMTP mit App-Passwort):
 //   1. an kontakt@ und, falls im CMS hinterlegt, an die Kontakt-E-Mail der Wunsch-Mannschaft
 //   2. eine Eingangsbestätigung an die angegebene Adresse
-// Es wird nichts gespeichert und nichts aus dem Formular geloggt.
+// Anfragen von außerhalb der EU, des EWR und der Schweiz gehen nicht an den Verein und bekommen
+// keine Bestätigung. Sie liegen bis zum Wochenbericht im Postfach noreply@ (api/auslandsbericht.mjs).
+// Auf der Website wird nichts gespeichert und nichts aus dem Formular geloggt.
 //
 // Umgebungsvariablen in Vercel:
 //   SMTP_USER        noreply@fc-treptow.de
@@ -11,10 +13,12 @@
 //   MAIL_TO          optional, Standard kontakt@fc-treptow.de
 //   ALTCHA_HMAC_KEY  siehe src/lib/altcha.mjs
 //   MAIL_DRY_RUN=1   nur lokal zum Testen: Mails werden nicht verschickt, sondern ausgegeben
-import nodemailer from 'nodemailer';
 import { checkSolution, MIN_FILL_MS } from '../src/lib/altcha.mjs';
 import { validateTrial } from '../src/lib/trialValidate.mjs';
 import { clubMail, confirmMail } from '../src/lib/trialMail.mjs';
+import { mailUser, transport } from '../src/lib/mailer.mjs';
+import { regionOf } from '../src/lib/trialRegion.mjs';
+import { heldMail } from '../src/lib/heldRequests.mjs';
 import { formTeams } from './_teams.mjs';
 
 const MAX_BODY = 10_000;
@@ -29,18 +33,6 @@ function sameOrigin(request) {
   } catch {
     return false;
   }
-}
-
-function transport() {
-  if (process.env.MAIL_DRY_RUN === '1') return nodemailer.createTransport({ jsonTransport: true });
-  const { SMTP_USER, SMTP_PASS } = process.env;
-  if (!SMTP_USER || !SMTP_PASS) throw new Error('SMTP_USER oder SMTP_PASS fehlt');
-  return nodemailer.createTransport({
-    host: process.env.SMTP_HOST || 'smtp.gmail.com',
-    port: 465,
-    secure: true,
-    auth: { user: SMTP_USER, pass: SMTP_PASS.replace(/\s/g, '') },
-  });
 }
 
 export async function POST(request) {
@@ -70,7 +62,21 @@ export async function POST(request) {
   const r = checked.data;
   const team = r.team ? formTeams[r.team] : undefined;
 
-  const user = process.env.SMTP_USER || 'noreply@fc-treptow.de';
+  const user = mailUser();
+  const region = regionOf(request.headers.get('x-vercel-ip-country'));
+
+  if (region.status === 'blocked') {
+    try {
+      const held = heldMail({ ...r, country: region.country, teamName: team?.name ?? '', at: new Date().toISOString() });
+      const info = await transport().sendMail({ from: user, to: user, subject: held.subject, text: held.text });
+      if (process.env.MAIL_DRY_RUN === '1') console.log(info.message.toString());
+    } catch (err) {
+      // Fehlt dann nur im Wochenbericht, die Antwort bleibt dieselbe
+      console.error('probetraining: Auslandsanfrage nicht abgelegt', err instanceof Error ? err.message : err);
+    }
+    return json({ error: 'region' }, 403);
+  }
+
   const clubTo = (process.env.MAIL_TO || 'kontakt@fc-treptow.de').toLowerCase();
   const recipients = [clubTo];
   if (team?.contact && team.contact !== clubTo) recipients.push(team.contact);
@@ -79,7 +85,7 @@ export async function POST(request) {
   let mailer;
   try {
     mailer = transport();
-    const club = clubMail(r, team);
+    const club = clubMail(r, team, region);
     const info = await mailer.sendMail({
       from: { name: 'FC Treptow Probetraining', address: user },
       to: recipients,

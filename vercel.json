@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": false,
+  "crons": [{ "path": "/api/auslandsbericht", "schedule": "0 6 * * 1" }],
   "headers": [
     {
       "source": "/(.*)",

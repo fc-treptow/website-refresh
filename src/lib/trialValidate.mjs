@@ -9,7 +9,8 @@ export const contactWays = ['email', 'phone', 'whatsapp'];
 export const limits = { name: 80, email: 120, phone: 20, experience: 1000 };
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const phonePattern = /^\+?[0-9 ()/-]{6,20}$/;
+// Immer mit Ländervorwahl (+49 oder 0049), sonst zeigt der WhatsApp-Link auf eine falsche Nummer
+const phonePattern = /^(\+|00)[1-9][0-9 ()/-]{6,18}$/;
 const linkPattern = /(https?:\/\/|www\.|\[url|<a\s)/i;
 const lineBreak = /[\r\n]/;
 
@@ -58,14 +59,11 @@ export function validateTrial(body, teams) {
 }
 
 /**
- * Telefonnummer für einen wa.me-Link: nur Ziffern, mit Ländervorwahl (deutsche Nummern ohne
- * Vorwahl bekommen 49).
+ * Telefonnummer für einen wa.me-Link: nur Ziffern, mit Ländervorwahl. Die überflüssige Null in
+ * +49 (0)176 oder +49 0176 fällt weg.
  * @param {string} phone
  */
 export function whatsappNumber(phone) {
-  let digits = phone.replace(/[^0-9+]/g, '');
-  if (digits.startsWith('+')) digits = digits.slice(1);
-  else if (digits.startsWith('00')) digits = digits.slice(2);
-  else if (digits.startsWith('0')) digits = `49${digits.slice(1)}`;
-  return digits.replace(/\D/g, '');
+  const digits = phone.replace(/\(0\)/, '').replace(/\D/g, '').replace(/^00/, '');
+  return digits.replace(/^490+/, '49');
 }
