@@ -1132,6 +1132,41 @@
       "permanent": true
     },
     {
+      "source": "/news/2026-12-s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "destination": "/info/s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "permanent": true
+    },
+    {
+      "source": "/en/news/2026-12-s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "destination": "/en/info/s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "permanent": true
+    },
+    {
+      "source": "/tr/news/2026-12-s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "destination": "/tr/info/s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "permanent": true
+    },
+    {
+      "source": "/ar/news/2026-12-s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "destination": "/ar/info/s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "permanent": true
+    },
+    {
+      "source": "/es/news/2026-12-s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "destination": "/es/info/s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "permanent": true
+    },
+    {
+      "source": "/fr/news/2026-12-s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "destination": "/fr/info/s%C3%BCdost-cup-2027-teams-f%C3%BCr-unser-hallenturnier-gesucht",
+      "permanent": true
+    },
+    {
+      "source": "/feed/:path*",
+      "destination": "/news/rss.xml",
+      "permanent": true
+    },
+    {
       "source": "/goldenes-ticket",
       "destination": "/probetraining",
       "permanent": true

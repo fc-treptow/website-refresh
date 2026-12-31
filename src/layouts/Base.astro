@@ -30,6 +30,8 @@ const { title, description = t.footerTagline, image: ownImage, imageAlt: ownImag
 const dir = isRtl(lang) ? 'rtl' : 'ltr';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const bare = path.replace(new RegExp(`^/(${locales.filter((x) => x !== defaultLocale).join('|')})(?=/|$)`), '') || '/';
+// Die 404-Seite gibt es nur einmal (kein /en/404 usw.): Sprachlinks führen dort zur Startseite.
+const langPath = bare === '/404' ? '/' : path;
 // Ohne eigenes Bild: News-Beiträge und die News-Übersicht bekommen das News-Standardbild, alle
 // anderen Seiten Wappen und Vereinsname. "||" statt Vorgabewert, weil das CMS geleerte Bildfelder
 // als "" speichern kann.
@@ -211,7 +213,7 @@ const socials = [
             <div data-lang-dropdown class="invisible absolute end-0 top-full mt-2 w-44 origin-top scale-95 rounded-sm bg-card p-1.5 opacity-0 shadow-[0_24px_48px_-24px_rgba(22,24,29,0.35)] ring-1 ring-line transition-[opacity,transform,visibility] duration-200 ease-(--ease-club)">
               {locales.map((locale) => (
                 <a
-                  href={localizedPath(path, locale)}
+                  href={localizedPath(langPath, locale)}
                   lang={locale}
                   hreflang={locale}
                   class:list={[
@@ -301,7 +303,7 @@ const socials = [
             <a href={l(lang, '/impressum')} class="hover:text-paper">{t.footerImpressum}</a>
             <a href={l(lang, '/datenschutz')} class="hover:text-paper">{t.footerDatenschutz}</a>
             {locales.filter((x) => x !== lang).map((locale) => (
-              <a href={localizedPath(path, locale)} lang={locale} hreflang={locale} class="hover:text-paper">{languageNames[locale]}</a>
+              <a href={localizedPath(langPath, locale)} lang={locale} hreflang={locale} class="hover:text-paper">{languageNames[locale]}</a>
             ))}
           </div>
         </div>
@@ -374,7 +376,7 @@ const socials = [
           {locales.map((locale) => (
             <li>
               <a
-                href={localizedPath(path, locale)}
+                href={localizedPath(langPath, locale)}
                 lang={locale}
                 hreflang={locale}
                 aria-current={locale === lang ? 'true' : undefined}
