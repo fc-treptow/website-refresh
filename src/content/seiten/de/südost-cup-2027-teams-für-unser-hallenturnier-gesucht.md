@@ -8,7 +8,7 @@ intro: >+
 
 image: /images/uploads/seitenbild-1200×630-1x.png
 imageAlt: FC Treptow Südost-Cup Hallenturnier 2027
-noindex: false
+noindex: true
 ---
 Der Winter gehört der Halle. Mit dem Südost-Cup starten wir ein neues Hallenturnier im Berliner Südosten: ein Tag Hallenfußball, faire Spiele und ein Pokal für das beste Team.
 
